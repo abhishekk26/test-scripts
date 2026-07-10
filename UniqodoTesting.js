@@ -1,3 +1,3 @@
 <script>
-console.log("One Drive Public link working !!!")
+console.log("Github link working !!!")
 </script>
